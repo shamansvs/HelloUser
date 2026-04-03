@@ -1,4 +1,0 @@
-2026-04-03 14:40:44,030 INFO  ua.vitalik.Main - Application started
-2026-04-03 14:40:44,033 INFO  ua.vitalik.LoadProperties - Properties loaded from external file: config.properties
-2026-04-03 14:40:44,127 INFO  ua.vitalik.Main - {"message":"Привіт Vitalik!"}
-2026-04-03 14:40:44,127 INFO  ua.vitalik.Main - Application finished
