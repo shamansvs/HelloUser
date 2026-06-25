@@ -17,7 +17,7 @@ public class Main {
         Properties properties = loadProperties.loadProperties("config.properties");
         String username = properties.getProperty("username", "Default User");
         Message message = new Message("Привіт " + username + "!");
-        String format = System.getProperty("output.format");
+        String format = System.getProperty("output.format", "json");
         try {
             ObjectMapper objectMapper = "xml".equalsIgnoreCase(format) ? new XmlMapper() : new ObjectMapper();
             LOGGER.info(objectMapper.writeValueAsString(message));
